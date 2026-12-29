@@ -1,0 +1,9 @@
+PASS apply_manifest
+PASS disposition
+PASS validator_list_apply
+PASS invalid_disposition
+PASS overlay_manifests
+PASS rate_limit_policy
+PASS revocation_terminal
+PASS sequence_monotonic
+TOTAL 8 passed, 0 failed

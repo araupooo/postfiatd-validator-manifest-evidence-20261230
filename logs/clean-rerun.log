@@ -1,0 +1,17 @@
+PASS apply_manifest
+PASS disposition
+PASS validator_list_apply
+PASS invalid_disposition
+PASS overlay_manifests
+PASS rate_limit_policy
+PASS revocation_terminal
+PASS sequence_monotonic
+TOTAL 8 passed, 0 failed
+PASS C01 src/xrpld/app/misc/detail/Manifest.cpp:390-400 applyManifest apply_manifest
+PASS C02 src/xrpld/app/misc/detail/Manifest.cpp:390-400 ManifestDisposition disposition
+PASS C03 src/xrpld/app/misc/detail/ValidatorList.cpp:1130-1140 validatorManifests_.applyManifest validator_list_apply
+PASS C04 src/xrpld/app/misc/detail/ValidatorList.cpp:1130-1140 ManifestDisposition::invalid invalid_disposition
+PASS C05 src/xrpld/overlay/detail/OverlayImpl.cpp:635-645 onManifests overlay_manifests
+PASS C06 src/xrpld/app/misc/detail/Manifest.cpp:390-400 ManifestRateLimitCapPolicy rate_limit_policy
+PIN 0085a1ff885d6a446369cf73a4430f75af22be55
+TOTAL 6 citations verified, 0 failed

@@ -1,0 +1,2 @@
+FAIL C01 src/xrpld/app/misc/detail/Manifest.cpp:390-400 TAMPERED-NEEDLE apply_manifest
+TAMPER correctly failed (expected failure)
