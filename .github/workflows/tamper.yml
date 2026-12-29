@@ -1,0 +1,13 @@
+name: tamper-expected-failure
+on: workflow_dispatch
+jobs:
+  tamper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mutate citation and expect verifier failure
+        shell: bash
+        run: |
+          sed -i s/applyManifest/TAMPERED-NEEDLE/ INDEX.md
+          echo mutated INDEX.md applyManifest to TAMPERED-NEEDLE
+          python3 verify_upstream.py
